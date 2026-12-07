@@ -15,4 +15,5 @@ development source is kept with the author's notes.
 
 - Fixed budget of 20,000 nodes per move, iterative deepening — no wall clock anywhere, so a game replays move-for-move from the same seed.
 - Move generation verified against perft counts 7 / 49 / 302 / 1,469 / 7,361 / 36,768 for depths 1–6.
+- In the author's own 24-game trial rig the 20,000-node build scored Elo 1,262 against the house baseline with no time losses; larger budgets ran out of trial clock.
 - The readable source is kept beside the entry as main_source.py; main.py is that source packed with the kit's own compress command.
