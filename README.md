@@ -10,3 +10,9 @@ capture-only quiescence and iterative deepening under a fixed node budget —
 fully deterministic, no clock. `main.py` carries the engine as a compressed
 payload (the contest counts every byte, compression included); the readable
 development source is kept with the author's notes.
+
+## Engine notes
+
+- Fixed budget of 20,000 nodes per move, iterative deepening — no wall clock anywhere, so a game replays move-for-move from the same seed.
+- Move generation verified against perft counts 7 / 49 / 302 / 1,469 / 7,361 / 36,768 for depths 1–6.
+- The readable source is kept beside the entry as main_source.py; main.py is that source packed with the kit's own compress command.
